@@ -1,0 +1,87 @@
+@import "tailwindcss";
+
+/*
+ * Design tokens. The whole palette lives here — change --accent
+ * (light and dark) to re-theme the site.
+ */
+:root {
+  --bg: #ffffff;
+  --surface: #f7f7f6;
+  --fg: #18181b;
+  --muted: #51525c;
+  --edge: #e4e4e7;
+  --accent: #2563eb;
+}
+
+[data-theme="dark"] {
+  --bg: #0b0b0d;
+  --surface: #141417;
+  --fg: #f4f4f5;
+  --muted: #a1a1aa;
+  --edge: #26262b;
+  --accent: #7aaaff;
+  color-scheme: dark;
+}
+
+/* Expose tokens as Tailwind utilities: bg-bg, text-fg, border-edge, text-accent… */
+@theme inline {
+  --color-bg: var(--bg);
+  --color-surface: var(--surface);
+  --color-fg: var(--fg);
+  --color-muted: var(--muted);
+  --color-edge: var(--edge);
+  --color-accent: var(--accent);
+  --font-sans: var(--font-inter), ui-sans-serif, system-ui, sans-serif;
+  --font-mono: var(--font-jetbrains-mono), ui-monospace, monospace;
+}
+
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 5rem; /* keep anchor targets clear of the sticky header */
+}
+
+body {
+  background-color: var(--bg);
+  color: var(--fg);
+  text-rendering: optimizeLegibility;
+}
+
+::selection {
+  background-color: var(--accent);
+  color: var(--bg);
+}
+
+:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 2px;
+}
+
+/*
+ * Fade-in on scroll. The hidden state only applies under html.js
+ * (set by the inline script in layout.tsx), so content stays visible
+ * without JavaScript. IntersectionObserver adds .is-visible.
+ */
+html.js .reveal {
+  opacity: 0;
+  translate: 0 0.75rem;
+  transition:
+    opacity 0.5s ease-out,
+    translate 0.5s ease-out;
+}
+
+html.js .reveal.is-visible {
+  opacity: 1;
+  translate: 0 0;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  html.js .reveal {
+    opacity: 1;
+    translate: none;
+    transition: none;
+  }
+}
