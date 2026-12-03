@@ -46,10 +46,15 @@ export function ExternalLink({
   );
 }
 
-/** Screenshots in a phone or browser frame; scrolls sideways when narrow. */
+/**
+ * Screenshots in a phone or browser frame; phones scroll sideways when narrow.
+ * The home page (not `large`) shows only the first desktop shot when there is
+ * one, so each sheet stays short; the case page shows them all.
+ */
 export function Shots({ shots, large = false }: { shots: Shot[]; large?: boolean }) {
-  const phones = shots.filter((s) => s.frame === "phone");
-  const browsers = shots.filter((s) => s.frame === "browser");
+  const allBrowsers = shots.filter((s) => s.frame === "browser");
+  const browsers = large ? allBrowsers : allBrowsers.slice(0, 1);
+  const phones = large || browsers.length === 0 ? shots.filter((s) => s.frame === "phone") : [];
   return (
     <div className="grid min-w-0 gap-4">
       {browsers.map((shot) => (
