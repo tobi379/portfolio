@@ -39,7 +39,6 @@ export type Project = {
   flow?: string[];
   links?: ProjectLink[];
   privateNote?: string;
-  alsoBuilt?: { label: string; links: ProjectLink[] };
   detail: {
     problem: string;
     role: string;
@@ -65,7 +64,9 @@ export type Content = {
   meta: { title: string; description: string };
   ui: {
     skip: string;
-    nav: { work: string; other: string; skills: string; about: string; contact: string };
+    nav: { services: string; work: string; process: string; other: string; skills: string; about: string; contact: string };
+    cta: string;
+    ctaSubject: string;
     switchLang: string;
     themeToLight: string;
     themeToDark: string;
@@ -95,6 +96,8 @@ export type Content = {
     meta: { label: string; value: string }[];
     stats: { value: string; label: string }[];
   };
+  services: { title: string; intro: string; items: { title: string; body: string }[] };
+  process: { title: string; intro: string; steps: { title: string; body: string }[] };
   projects: Project[];
   otherWork: { title: string; items: OtherItem[] }[];
   skills: { title: string; skills: string[] }[];

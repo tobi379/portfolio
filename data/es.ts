@@ -10,7 +10,9 @@ export const es: Content = {
   },
   ui: {
     skip: "Ir al contenido",
-    nav: { work: "Proyectos", other: "Otros trabajos", skills: "Tecnologías", about: "Sobre mí", contact: "Contacto" },
+    nav: { services: "Servicios", work: "Proyectos", process: "Cómo trabajo", other: "Otros trabajos", skills: "Tecnologías", about: "Sobre mí", contact: "Contacto" },
+    cta: "Contame tu proyecto",
+    ctaSubject: "Nuevo proyecto",
     switchLang: "English",
     themeToLight: "Cambiar a tema claro",
     themeToDark: "Cambiar a tema oscuro",
@@ -49,6 +51,58 @@ export const es: Content = {
       { value: "3", label: "apps móviles: iOS nativo, Expo y Capacitor" },
       { value: "4.000+", label: "commits propios en los últimos 13 meses" },
       { value: "191", label: "tablas con aislamiento por empresa en el SaaS más grande" },
+    ],
+  },
+  services: {
+    title: "Servicios",
+    intro: "Lo que podés contratarme. Cada proyecto lo hago yo, de punta a punta, y queda funcionando en producción.",
+    items: [
+      {
+        title: "Plataformas y SaaS para empresas",
+        body: "Plataformas multiempresa con roles, cobros y tableros, para manejar tu propia operación o para vender como suscripción mensual.",
+      },
+      {
+        title: "Apps para iPhone y Android",
+        body: "Nativas en Swift o multiplataforma con Expo, publicadas en App Store y Google Play con las cuentas de tu empresa.",
+      },
+      {
+        title: "WhatsApp, IA y automatización",
+        body: "Campañas y bots con la API oficial de WhatsApp, copilotos y extracción de datos con IA, e integraciones que eliminan trabajo manual.",
+      },
+      {
+        title: "Modernizar sistemas viejos",
+        body: "Llevar apps de escritorio y planillas a la web sin frenar el negocio, conectando con bases de datos que no se pueden tocar.",
+      },
+      {
+        title: "Sitios web y catálogos",
+        body: "Sitios y catálogos de productos rápidos y autogestionables para marcas y empresas, con un panel que tu equipo puede usar.",
+      },
+      {
+        title: "Mantenimiento y hosting",
+        body: "Monitoreo, backups, actualizaciones y hosting en Vercel, Railway o tu propio servidor, con un plan mensual de horas.",
+      },
+    ],
+  },
+  process: {
+    title: "Cómo trabajo",
+    intro: "Etapas claras, precios fijos y nada que te ate a mí.",
+    steps: [
+      {
+        title: "Llamada y definición",
+        body: "Acordamos qué construir primero, un precio fijo por etapa y criterios de aceptación por escrito.",
+      },
+      {
+        title: "Entregas por etapas",
+        body: "Software usable cada pocas semanas y una reunión semanal. Pagás por etapa aprobada.",
+      },
+      {
+        title: "Calidad que se puede verificar",
+        body: "Tests automáticos, integración continua y chequeos de seguridad en cada cambio, más backups que ya se restauraron.",
+      },
+      {
+        title: "Tu código, tus cuentas",
+        body: "Código, bases de datos, servidores y cuentas de las tiendas a nombre de tu empresa desde el primer día.",
+      },
     ],
   },
   projects: [
@@ -400,49 +454,36 @@ export const es: Content = {
     },
     {
       slug: "dal-santo",
-      title: "Pedidos B2B para vendedores en calle",
-      kind: "App de pedidos para vendedores que escribe en la base de datos heredada de la fábrica",
-      context: "Dal Santo · distribuidor líder de bicicletas en Argentina · cliente desde dic 2024",
+      title: "Sistema de vendedores Dal Santo",
+      kind: "App web de pedidos para vendedores, con GPS en cada pedido, que escribe en la base heredada de la fábrica",
+      context: "Dal Santo · fábrica de bicicletas (Fire Bird, Raleigh, KTM) · cliente desde dic 2024",
       oneLiner:
-        "Una app web pensada para el celular que reemplazó la vieja herramienta de escritorio de los vendedores. Escribe los pedidos en la base de datos heredada de la fábrica sin poder modificarla, y sigue tomando pedidos aunque esa base se caiga.",
-      role: "Desarrollador único, cliente continuo. También hice tres sitios de marca y su hosting.",
+        "Modernicé la aplicación de escritorio para Windows que usaban los vendedores y la convertí en una app web para el celular. Cada pedido queda con su ubicación GPS, así la administración ve desde dónde se generó, y los pedidos llegan a la base heredada de la fábrica sin modificarla, aunque esa base esté caída.",
+      role: "Desarrollador único, cliente continuo. También hice los tres sitios de marca y la tienda online.",
       period: "Dic 2024 – hoy",
       status: { label: "En producción", live: true },
       metrics: [
-        { value: "4", label: "sistemas para el mismo cliente" },
+        { value: "100 %", label: "de los pedidos con ubicación GPS verificada" },
         { value: "0", label: "cambios al esquema de la base heredada" },
-        { value: "100 %", label: "de los pedidos con GPS verificado" },
+        { value: "Windows → web", label: "app de escritorio reemplazada por una app para el celular" },
       ],
       cardBullets: [
+        "Los vendedores cobran viáticos y la administración sospechaba que algunos cargaban pedidos desde su casa. Ahora ningún pedido se guarda sin una ubicación GPS válida, verificada en el servidor.",
         "Una bandeja de salida persistente en lugar de escribir directo en la base de la fábrica: los pedidos se guardan primero en Postgres, así los vendedores siguen vendiendo aunque la fábrica se caiga.",
         "Integrado a un sistema heredado que no podía modificar, respetando su formato histórico exacto sin cortar una operación en marcha.",
-        "Migré el sistema de ventas y los tres sitios de marca a un solo servidor VPS endurecido, declarado en un archivo de configuración.",
       ],
       stack: ["TypeScript", "Next.js", "React", "PostgreSQL", "SQL Server", "Zod", "Tailwind", "Coolify", "Docker"],
       flow: ["Celular + GPS", "Bandeja en Postgres", "Worker de sincronización", "SQL Server heredado"],
-      shots: [
-        {
-          src: "/work/firebird-site.jpg",
-          alt: "Sitio de Fire Bird para el mismo cliente: el título 'Tu próxima bicicleta' junto a una bicicleta sobre un círculo rojo",
-          frame: "browser",
-          width: 1440,
-          height: 900,
-        },
-      ],
-      privateNote: "El sistema de ventas es interno · los sitios de marca son públicos",
-      alsoBuilt: {
-        label: "También para Dal Santo:",
-        links: [
-          { label: "KTM", href: "https://ktmbikesargentina.com.ar" },
-          { label: "Raleigh", href: "https://bicicletasraleigh.com.ar" },
-          { label: "Fire Bird", href: "https://bicicletasfirebird.com.ar" },
-        ],
-      },
+      privateNote: "Sistema interno · no es público",
       detail: {
         problem:
-          "Los vendedores de Dal Santo visitan a los distribuidores mayoristas y cargan los pedidos en el momento. Lo hacían con una herramienta de escritorio vieja, y la empresa quería reemplazarla y además verificar por GPS cada pedido: a los vendedores se les pagan viáticos, así que los dueños necesitaban confirmar que las visitas realmente ocurrían. El sistema nuevo también tenía que escribir en la base de datos de la fábrica sin poder modificarla, y seguir funcionando cuando esa base no estuviera disponible.",
-        role: "Desarrollador único, de punta a punta: el modelo de datos, la sincronización con la base heredada de la fábrica, la app de ventas, las reglas de negocio y el despliegue. Después hice los sitios de KTM, Raleigh y Fire Bird y pasé todo a un solo servidor.",
+          "Dal Santo fabrica bicicletas (Fire Bird, Raleigh y KTM) y las vende al por mayor a distribuidores. Sus vendedores visitan a esos distribuidores y cargan los pedidos en el momento, con una aplicación de escritorio para Windows que ya estaba vieja. A los vendedores se les pagan viáticos, y la administración sospechaba que algunos generaban los pedidos desde su casa y cobraban igual los viajes. La empresa quería un reemplazo moderno que demostrara desde dónde se carga cada pedido. Además tenía que escribir en la base de datos existente de la fábrica sin modificarla, y seguir funcionando cuando esa base no estuviera disponible.",
+        role: "Desarrollador único, de punta a punta: el modelo de datos, la sincronización con la base heredada de la fábrica, la app de ventas, las reglas de GPS y antifraude, y el despliegue.",
         decisions: [
+          {
+            title: "El GPS como regla de negocio en el servidor.",
+            body: "Ningún pedido se guarda sin una ubicación válida: el servidor verifica precisión, antigüedad y coherencia de horarios, y la administración ve en cada pedido desde dónde se cargó. Las señales de geolocalización por IP y de VPN marcan anomalías para revisar, pero nunca frenan una venta.",
+          },
           {
             title: "Bandeja de salida separada de la base de la fábrica.",
             body: "Los pedidos se guardan primero en mi propia base PostgreSQL, marcados como pendientes, y un proceso en segundo plano los sincroniza con el SQL Server heredado. Un corte de luz en la planta ya no frena las ventas.",
@@ -460,16 +501,8 @@ export const es: Content = {
             body: "El worker reclama los pedidos pendientes con FOR UPDATE SKIP LOCKED y una corrida posterior libera lo que quedó trabado. Pensado para varios workers sin envíos dobles.",
           },
           {
-            title: "El GPS como regla de negocio en el servidor.",
-            body: "Ningún pedido se guarda sin GPS válido: el servidor verifica precisión, antigüedad y coherencia de horarios. Las señales de geolocalización por IP marcan anomalías para revisar, pero nunca frenan una venta.",
-          },
-          {
             title: "Vinculación de dispositivos con aprobación.",
             body: "Una cookie de dispositivo firmada con HMAC-SHA256. El primer celular de cada vendedor se aprueba solo; los siguientes esperan a que un administrador los valide.",
-          },
-          {
-            title: "Un solo servidor para todo el cliente.",
-            body: "Los sitios de marca y el sistema de ventas pasaron de Railway a un VPS con Coolify, declarado en un archivo de configuración, con acceso SSH solo por clave, fail2ban y una base de datos por sitio.",
           },
         ],
         tradeoffs: [
@@ -551,6 +584,23 @@ export const es: Content = {
     },
   ],
   otherWork: [
+    {
+      title: "Dal Santo · fábrica de bicicletas",
+      items: [
+        { name: "Fire Bird", summary: "Sitio de catálogo de la marca: modelos, fichas y dónde comprar.", href: "https://bicicletasfirebird.com.ar" },
+        { name: "Raleigh", summary: "Sitio de catálogo de la marca: modelos, fichas y dónde comprar.", href: "https://bicicletasraleigh.com.ar" },
+        {
+          name: "KTM",
+          summary: "Empezó como e-commerce; pasó a catálogo cuando la empresa decidió seguir vendiendo solo al por mayor.",
+          href: "https://ktmbikesargentina.com.ar",
+        },
+        {
+          name: "De Bicicletas",
+          summary: "Tienda en Tienda Nube para vender las tres marcas directo al público. Desarrollada, por lanzar.",
+          note: "Por lanzar",
+        },
+      ],
+    },
     {
       title: "Productos y plataformas",
       items: [

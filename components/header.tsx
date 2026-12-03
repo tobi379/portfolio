@@ -7,8 +7,9 @@ import { ThemeToggle } from "@/components/theme-toggle";
 export function Header({ c, altHref }: { c: Content; altHref: string }) {
   const home = `/${c.lang}`;
   const nav = [
+    { label: c.ui.nav.services, href: `${home}#services` },
     { label: c.ui.nav.work, href: `${home}#work` },
-    { label: c.ui.nav.about, href: `${home}#about` },
+    { label: c.ui.nav.process, href: `${home}#process` },
     { label: c.ui.nav.contact, href: `${home}#contact` },
   ];
   return (

@@ -10,7 +10,9 @@ export const en: Content = {
   },
   ui: {
     skip: "Skip to content",
-    nav: { work: "Work", other: "Other work", skills: "Skills", about: "About", contact: "Contact" },
+    nav: { services: "Services", work: "Work", process: "How I work", other: "Other work", skills: "Skills", about: "About", contact: "Contact" },
+    cta: "Tell me about your project",
+    ctaSubject: "New project",
     switchLang: "Español",
     themeToLight: "Switch to light theme",
     themeToDark: "Switch to dark theme",
@@ -49,6 +51,58 @@ export const en: Content = {
       { value: "3", label: "mobile apps: native iOS, Expo and Capacitor" },
       { value: "4,000+", label: "commits of my own in the last 13 months" },
       { value: "191", label: "tables with per-company isolation in the largest SaaS" },
+    ],
+  },
+  services: {
+    title: "Services",
+    intro: "What you can hire me for. Every project is built by me, end to end, and runs in production.",
+    items: [
+      {
+        title: "Business platforms and SaaS",
+        body: "Multi-company platforms with roles, billing and dashboards, to run your own operation or to sell as a monthly subscription.",
+      },
+      {
+        title: "iPhone and Android apps",
+        body: "Native Swift or cross-platform with Expo, published in the App Store and Google Play under your company's accounts.",
+      },
+      {
+        title: "WhatsApp, AI and automation",
+        body: "Campaigns and bots on the official WhatsApp API, AI copilots and data extraction, and integrations that remove manual work.",
+      },
+      {
+        title: "Modernizing legacy systems",
+        body: "Move desktop apps and spreadsheets to the web without stopping the business, connecting to databases that can't be changed.",
+      },
+      {
+        title: "Websites and catalogs",
+        body: "Fast, self-managed sites and product catalogs for brands and companies, with an admin panel your team can use.",
+      },
+      {
+        title: "Maintenance and hosting",
+        body: "Monitoring, backups, updates and hosting on Vercel, Railway or your own server, with a monthly plan of hours.",
+      },
+    ],
+  },
+  process: {
+    title: "How I work",
+    intro: "Clear stages, fixed prices and nothing locked in on my side.",
+    steps: [
+      {
+        title: "Call and definition",
+        body: "We agree on what to build first, a fixed price for each stage and written acceptance criteria.",
+      },
+      {
+        title: "Delivery in stages",
+        body: "Usable software every few weeks and a weekly check-in. You pay per approved stage.",
+      },
+      {
+        title: "Quality you can check",
+        body: "Automated tests, continuous integration and security checks on every change, plus backups that have been restored.",
+      },
+      {
+        title: "Your code, your accounts",
+        body: "Code, databases, servers and store accounts in your company's name from day one.",
+      },
     ],
   },
   projects: [
@@ -400,49 +454,36 @@ export const en: Content = {
     },
     {
       slug: "dal-santo",
-      title: "B2B Field-Sales & Order Platform",
-      kind: "Mobile order app for sales reps, writing into a legacy factory database",
-      context: "Dal Santo · Argentina's leading bicycle distributor · client since Dec 2024",
+      title: "Dal Santo Field-Sales System",
+      kind: "Web order app for sales reps, with GPS on every order, writing into the factory's legacy database",
+      context: "Dal Santo · bicycle manufacturer (Fire Bird, Raleigh, KTM) · client since Dec 2024",
       oneLiner:
-        "A mobile-first web app that replaced the sales team's aging desktop tool. It writes orders into a legacy factory database it isn't allowed to modify, and keeps taking orders even when that database goes down.",
-      role: "Sole developer, ongoing client. Also built three brand sites and their hosting.",
+        "Modernized the sales team's Windows desktop app into a mobile web app. Every order is stamped with GPS so management can see where it was placed, and orders flow into the factory's legacy database without modifying it, even when that database is down.",
+      role: "Sole developer, ongoing client. Also built the three brand sites and the direct-to-consumer store.",
       period: "Dec 2024 – present",
       status: { label: "In production", live: true },
       metrics: [
-        { value: "4", label: "systems for the same client" },
+        { value: "100%", label: "of orders with a verified GPS location" },
         { value: "0", label: "changes to the legacy database schema" },
-        { value: "100%", label: "of orders GPS-verified" },
+        { value: "Windows → web", label: "desktop app replaced by a phone-first app" },
       ],
       cardBullets: [
+        "Reps are paid travel expenses, and management suspected some orders were being placed from home. Now no order is saved without a valid GPS location, checked on the server.",
         "A durable outbox instead of writing straight to the factory database: orders land in Postgres first, so reps keep selling during factory outages.",
-        "Integrated into a legacy system I couldn't modify, matching its exact historical contract without breaking a live operation.",
-        "Moved the sales system and the three brand sites to a single hardened VPS, declared in one config file.",
+        "Integrated into a legacy system I couldn't modify, matching its exact historical contract without stopping a live operation.",
       ],
       stack: ["TypeScript", "Next.js", "React", "PostgreSQL", "SQL Server", "Zod", "Tailwind", "Coolify", "Docker"],
       flow: ["Rep's phone + GPS", "Postgres outbox", "Sync worker", "Legacy SQL Server"],
-      shots: [
-        {
-          src: "/work/firebird-site.jpg",
-          alt: "Fire Bird site for the same client: the headline 'Tu próxima bicicleta' next to a bike on a red circle",
-          frame: "browser",
-          width: 1440,
-          height: 900,
-        },
-      ],
-      privateNote: "The sales system is internal · the brand sites are public",
-      alsoBuilt: {
-        label: "Also built for Dal Santo:",
-        links: [
-          { label: "KTM", href: "https://ktmbikesargentina.com.ar" },
-          { label: "Raleigh", href: "https://bicicletasraleigh.com.ar" },
-          { label: "Fire Bird", href: "https://bicicletasfirebird.com.ar" },
-        ],
-      },
+      privateNote: "Internal system · not public",
       detail: {
         problem:
-          "Dal Santo's sales reps visit bulk-buying distributors and load orders on the spot. They were doing it on an aging desktop tool, and the company wanted a modern replacement with GPS verification of each order: reps are paid travel expenses, so the owners needed a reliable way to confirm that visits actually happened. The new system also had to write into the existing factory database without being allowed to modify it, and keep working when that database was unavailable.",
-        role: "Sole developer, end to end: the data model, the sync layer against the legacy factory database, the field-sales web app, the business rules and the deployment. Since then I also built the KTM, Raleigh and Fire Bird sites and moved everything to one VPS.",
+          "Dal Santo makes bicycles (Fire Bird, Raleigh and KTM) and sells them wholesale to distributors. Its sales reps visit those distributors and load orders on the spot, using a Windows desktop app that was showing its age. Reps are paid travel expenses, and management suspected that some of them were placing orders from home while still charging for the trips. The company wanted a modern replacement that proves where each order was placed. It also had to write into the factory's existing database without modifying it, and keep working when that database was unavailable.",
+        role: "Sole developer, end to end: the data model, the sync layer against the legacy factory database, the field-sales web app, the GPS and anti-fraud rules, and the deployment.",
         decisions: [
+          {
+            title: "GPS as a server-side business rule.",
+            body: "No order is saved without a valid location: the server checks accuracy, freshness and timestamp coherence, and management sees on each order where it was placed. IP-geolocation and VPN signals flag anomalies for review but never block a sale.",
+          },
           {
             title: "Durable outbox decoupled from the factory database.",
             body: "Orders are written first to my own PostgreSQL store, marked pending, and a background worker syncs them into the legacy SQL Server. A power cut at the plant no longer stops sales.",
@@ -460,16 +501,8 @@ export const en: Content = {
             body: "The sync worker claims pending orders with FOR UPDATE SKIP LOCKED and a later run releases anything stuck too long. Built for several workers with no double-send.",
           },
           {
-            title: "GPS as a server-side business rule.",
-            body: "No order is saved without valid GPS: the server checks accuracy, freshness and timestamp coherence. IP-geolocation signals flag anomalies for review but never block a sale.",
-          },
-          {
             title: "Device binding with admin approval.",
             body: "A device cookie signed with HMAC-SHA256. A rep's first phone is approved automatically; later devices wait until an admin validates them.",
-          },
-          {
-            title: "One server for the whole client.",
-            body: "The brand sites and the sales system moved from Railway to a single VPS running Coolify, declared in one config file, with SSH keys only, fail2ban and a database per site.",
           },
         ],
         tradeoffs: [
@@ -551,6 +584,23 @@ export const en: Content = {
     },
   ],
   otherWork: [
+    {
+      title: "Dal Santo · bicycle manufacturer",
+      items: [
+        { name: "Fire Bird", summary: "Brand catalog site: models, specs and where to buy.", href: "https://bicicletasfirebird.com.ar" },
+        { name: "Raleigh", summary: "Brand catalog site: models, specs and where to buy.", href: "https://bicicletasraleigh.com.ar" },
+        {
+          name: "KTM",
+          summary: "Started as an e-commerce store; became a catalog when the company kept selling wholesale only.",
+          href: "https://ktmbikesargentina.com.ar",
+        },
+        {
+          name: "De Bicicletas",
+          summary: "Tienda Nube store to sell the three brands directly to the public. Built, launching soon.",
+          note: "Launching soon",
+        },
+      ],
+    },
     {
       title: "Products & platforms",
       items: [

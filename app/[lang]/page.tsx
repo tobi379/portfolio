@@ -4,7 +4,7 @@ import { site } from "@/data/site";
 import type { Content, Project } from "@/data/types";
 import { Header } from "@/components/header";
 import { ArrowUpRightIcon, DownloadIcon, GitHubIcon, LinkedInIcon, MailIcon } from "@/components/icons";
-import { ExternalLink, Flow, Metrics, Shots, StackList, TitleBlock } from "@/components/parts";
+import { Flow, Metrics, Shots, StackList, TitleBlock } from "@/components/parts";
 import { notFound } from "next/navigation";
 
 type Params = Promise<{ lang: string }>;
@@ -44,11 +44,11 @@ function Hero({ c }: { c: Content }) {
         </dl>
         <div className="flex flex-wrap items-center gap-3 pt-1">
           <a
-            href={`mailto:${site.email}`}
+            href={`mailto:${site.email}?subject=${encodeURIComponent(c.ui.ctaSubject)}`}
             className="inline-flex items-center gap-2 bg-accent-ink px-4 py-2.5 text-sm font-semibold text-sheet transition-opacity hover:opacity-90"
           >
             <MailIcon className="size-4" />
-            {site.email}
+            {c.ui.cta}
           </a>
           <a
             href={site.cv}
@@ -83,6 +83,42 @@ function Hero({ c }: { c: Content }) {
   );
 }
 
+function Services({ c }: { c: Content }) {
+  return (
+    <section id="services" className={`${wrap} grid gap-8`} aria-labelledby="services-heading">
+      <SectionHead id="services-heading" title={c.services.title} intro={c.services.intro} />
+      <ul className="grid grid-cols-1 border-l border-t border-rule bg-sheet sm:grid-cols-2 lg:grid-cols-3">
+        {c.services.items.map((item) => (
+          <li key={item.title} className="grid content-start gap-2 border-b border-r border-rule p-5 sm:p-6">
+            <span aria-hidden="true" className="h-[3px] w-6 bg-accent" />
+            <h3 className="font-display text-[1.35rem] font-bold leading-tight">{item.title}</h3>
+            <p className="text-[0.95rem] leading-relaxed text-muted">{item.body}</p>
+          </li>
+        ))}
+      </ul>
+    </section>
+  );
+}
+
+function Process({ c }: { c: Content }) {
+  return (
+    <section id="process" className={`${wrap} grid gap-8`} aria-labelledby="process-heading">
+      <SectionHead id="process-heading" title={c.process.title} intro={c.process.intro} />
+      <ol className="grid grid-cols-1 gap-6 sm:grid-cols-2 lg:grid-cols-4">
+        {c.process.steps.map((step, i) => (
+          <li key={step.title} className="grid content-start gap-2 border-t border-ink pt-3">
+            <span className="font-display tabular text-[2.2rem] font-extrabold leading-none text-accent">
+              {String(i + 1).padStart(2, "0")}
+            </span>
+            <h3 className="font-semibold">{step.title}</h3>
+            <p className="text-[0.95rem] leading-relaxed text-muted">{step.body}</p>
+          </li>
+        ))}
+      </ol>
+    </section>
+  );
+}
+
 function ProjectSheet({ project, index, c }: { project: Project; index: number; c: Content }) {
   const href = `/${c.lang}/work/${project.slug}`;
   return (
@@ -109,14 +145,6 @@ function ProjectSheet({ project, index, c }: { project: Project; index: number; 
         {project.flow && !project.shots && <Flow steps={project.flow} label={c.ui.flow} />}
         <Metrics metrics={project.metrics} />
         <StackList stack={project.stack} label={c.ui.stack} />
-        {project.alsoBuilt && (
-          <p className="flex flex-wrap items-baseline gap-x-4 gap-y-1 text-sm text-muted">
-            {project.alsoBuilt.label}
-            {project.alsoBuilt.links.map((link) => (
-              <ExternalLink key={link.href} link={link} newTab={c.ui.newTab} />
-            ))}
-          </p>
-        )}
         <p>
           <Link href={href} className="inline-flex items-center gap-1.5 font-semibold text-accent-ink underline-offset-4 hover:underline">
             {c.ui.readCase} <span aria-hidden="true">→</span>
@@ -266,6 +294,7 @@ export default async function Home({ params }: { params: Params }) {
       <Header c={c} altHref={`/${otherLang(lang)}`} />
       <main className="grid gap-20 pb-20 sm:gap-24">
         <Hero c={c} />
+        <Services c={c} />
         <section id="work" className={`${wrap} grid gap-8`} aria-labelledby="work-heading">
           <SectionHead id="work-heading" title={c.ui.nav.work} intro={c.ui.workIntro} />
           <div className="grid gap-8">
@@ -274,6 +303,7 @@ export default async function Home({ params }: { params: Params }) {
             ))}
           </div>
         </section>
+        <Process c={c} />
         <OtherWork c={c} />
         <Skills c={c} />
         <About c={c} />

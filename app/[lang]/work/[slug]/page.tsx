@@ -4,7 +4,7 @@ import { notFound } from "next/navigation";
 import { getContent, isLang, langs, otherLang } from "@/data";
 import type { DetailPoint } from "@/data/types";
 import { Header } from "@/components/header";
-import { ExternalLink, Flow, Metrics, Shots, StackList, TitleBlock } from "@/components/parts";
+import { Flow, Metrics, Shots, StackList, TitleBlock } from "@/components/parts";
 
 type Params = Promise<{ lang: string; slug: string }>;
 
@@ -110,14 +110,6 @@ export default async function WorkPage({ params }: { params: Params }) {
           <Row label={c.ui.stack}>
             <div className="grid gap-4">
               <StackList stack={project.stack} label={c.ui.stack} />
-              {project.alsoBuilt && (
-                <p className="flex flex-wrap items-baseline gap-x-4 gap-y-1 text-sm text-muted">
-                  {project.alsoBuilt.label}
-                  {project.alsoBuilt.links.map((link) => (
-                    <ExternalLink key={link.href} link={link} newTab={c.ui.newTab} />
-                  ))}
-                </p>
-              )}
               {project.privateNote && <p className="font-mono text-sm text-muted">{project.privateNote}</p>}
             </div>
           </Row>
