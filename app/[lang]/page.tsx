@@ -51,8 +51,8 @@ function Hero({ c }: { c: Content }) {
             {c.ui.cta}
           </a>
           <a
-            href={site.cv}
-            download
+            href={`/cv-${c.lang}.pdf`}
+            download={`Tobias-Pazos-CV-${c.lang.toUpperCase()}.pdf`}
             className="inline-flex items-center gap-2 border border-ink px-4 py-2.5 text-sm font-semibold transition-colors hover:bg-ink hover:text-sheet"
           >
             <DownloadIcon className="size-4" />

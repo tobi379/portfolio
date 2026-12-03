@@ -6,7 +6,8 @@
     "dev": "next dev",
     "build": "next build",
     "start": "next start",
-    "lint": "eslint ."
+    "lint": "eslint .",
+    "cv": "npx -y playwright@1.62.1 pdf --paper-format=Letter --wait-for-timeout=2500 \"file://$PWD/cv/en.html\" public/cv-en.pdf && npx -y playwright@1.62.1 pdf --paper-format=A4 --wait-for-timeout=2500 \"file://$PWD/cv/es.html\" public/cv-es.pdf"
   },
   "dependencies": {
     "next": "^15.3.4",

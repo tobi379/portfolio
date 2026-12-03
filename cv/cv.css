@@ -1,0 +1,169 @@
+/*
+ * CV print styles. Same palette and type as the site, tuned for one page.
+ * Built to PDF with `npm run cv` (see package.json).
+ */
+@import url("https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@75..100,600..800&family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600&display=swap");
+
+:root {
+  --ink: #17202a;
+  --muted: #4f5a64;
+  --rule: #d3d7d2;
+  --accent: #d9531e;
+  --accent-ink: #a93f12;
+}
+
+@page {
+  margin: 0.36in 0.48in;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  -webkit-print-color-adjust: exact;
+  print-color-adjust: exact;
+}
+
+body {
+  margin: 0;
+  color: var(--ink);
+  font: 400 8.6pt/1.33 "IBM Plex Sans", Arial, sans-serif;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+header {
+  display: grid;
+  gap: 3pt;
+  padding-bottom: 8pt;
+  border-bottom: 2pt solid var(--ink);
+}
+
+h1 {
+  margin: 0;
+  font: 800 25pt/1 "Archivo", "Arial Narrow", sans-serif;
+  font-stretch: 82%;
+  word-spacing: 0.08em;
+}
+
+.role {
+  font: 600 12pt/1.2 "Archivo", "Arial Narrow", sans-serif;
+  font-stretch: 90%;
+  word-spacing: 0.08em;
+  color: var(--accent-ink);
+}
+
+.contact {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0 12pt;
+  font: 400 7.6pt/1.5 "IBM Plex Mono", monospace;
+  color: var(--muted);
+}
+
+.summary {
+  margin: 6pt 0 0;
+}
+
+section {
+  margin-top: 7pt;
+}
+
+h2 {
+  margin: 0 0 4pt;
+  padding-bottom: 2pt;
+  border-bottom: 0.75pt solid var(--rule);
+  font: 500 7.6pt/1.2 "IBM Plex Mono", monospace;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--muted);
+}
+
+.item {
+  margin-top: 4pt;
+  break-inside: avoid;
+}
+
+.item-head {
+  display: flex;
+  justify-content: space-between;
+  gap: 10pt;
+  align-items: baseline;
+}
+
+h3 {
+  margin: 0;
+  font-size: 9.4pt;
+  font-weight: 600;
+}
+
+h3 .org {
+  font-weight: 400;
+  color: var(--muted);
+}
+
+.when {
+  flex: none;
+  font: 400 7.8pt "IBM Plex Mono", monospace;
+  color: var(--muted);
+}
+
+.stack {
+  font: 400 7.6pt/1.4 "IBM Plex Mono", monospace;
+  color: var(--muted);
+}
+
+ul {
+  margin: 2pt 0 0;
+  padding: 0;
+  list-style: none;
+}
+
+li {
+  position: relative;
+  padding-left: 10pt;
+  margin-top: 1.5pt;
+}
+
+li::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  top: 0.62em;
+  width: 5pt;
+  height: 1.2pt;
+  background: var(--accent);
+}
+
+.skills {
+  display: grid;
+  grid-template-columns: 8.2em 1fr;
+  gap: 1.5pt 8pt;
+  margin: 0;
+}
+
+.skills dt {
+  font-weight: 600;
+}
+
+.skills dd {
+  margin: 0;
+}
+
+.two-col {
+  display: grid;
+  grid-template-columns: 1.5fr 1fr;
+  gap: 14pt;
+}
+
+.edu p {
+  margin: 0 0 2pt;
+}
+
+.edu .when {
+  margin-left: 4pt;
+}

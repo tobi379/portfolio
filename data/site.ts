@@ -8,5 +8,4 @@ export const site = {
   email: "t.pazos.carbonell@gmail.com",
   github: "https://github.com/tobi379",
   linkedin: "https://www.linkedin.com/in/tobias-pazos",
-  cv: "/cv.pdf",
 } as const;

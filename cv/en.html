@@ -1,0 +1,140 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Tobías Pazos · CV</title>
+<link rel="stylesheet" href="cv.css">
+<style>@page { size: Letter; }</style>
+</head>
+<body>
+
+<header>
+  <h1>Tobías Pazos</h1>
+  <div class="role">Full-Stack &amp; Mobile Developer</div>
+  <div class="contact">
+    <span>Buenos Aires, Argentina (UTC−3)</span>
+    <a href="mailto:t.pazos.carbonell@gmail.com">t.pazos.carbonell@gmail.com</a>
+    <a href="https://www.tobiaspazos.com.ar/en">tobiaspazos.com.ar</a>
+    <a href="https://www.linkedin.com/in/tobias-pazos">linkedin.com/in/tobias-pazos</a>
+    <a href="https://github.com/tobi379">github.com/tobi379</a>
+  </div>
+</header>
+
+<p class="summary">
+  I build complete business platforms end to end: data model, backend, web and mobile apps, and infrastructure.
+  Since 2024 I have shipped production systems for companies in construction, fintech, education, manufacturing and
+  real estate, working directly with owners, building with AI coding tools and automated tests on every change.
+</p>
+
+<section>
+  <h2>Experience</h2>
+
+  <div class="item">
+    <div class="item-head">
+      <h3>Full-Stack Developer <span class="org">· Sheltr (construction-tech SaaS) · sheltrhousing.com</span></h3>
+      <span class="when">Apr 2026 – Dec 2026</span>
+    </div>
+    <ul>
+      <li>Main contributor (82% of commits, team of five) to a multi-company platform that runs construction projects: budgets, purchasing, contractors, client billing and studio finances, with the exchange rate stored on every transaction.</li>
+      <li>Features end to end across budget-vs-actual, cost projection, procurement and cashflow (93 screens, 273 API endpoints); row-level security on 191 tables; WhatsApp interface for contractors; AI copilot on Claude models with evals in CI.</li>
+    </ul>
+  </div>
+
+  <div class="item">
+    <div class="item-head">
+      <h3>Freelance Full-Stack &amp; Mobile Developer <span class="org">· Remote</span></h3>
+      <span class="when">Jun 2024 – Present</span>
+    </div>
+    <ul>
+      <li>Production web and mobile systems for 10+ businesses, from first call to deployment and maintenance. Selected projects below.</li>
+    </ul>
+  </div>
+</section>
+
+<section>
+  <h2>Selected projects</h2>
+
+  <div class="item">
+    <div class="item-head">
+      <h3>Academic &amp; Billing Platform <span class="org">· private English institute · web + iOS/Android</span></h3>
+      <span class="when">Jul 2026 – Nov 2026</span>
+    </div>
+    <ul>
+      <li>Built solo: admin panel, Expo app for families, students, teachers and staff, fee engine (sibling discounts, pro-rating, absence credit) verified against the school's own spreadsheet, payroll, push notifications.</li>
+      <li>Migrated real data (200+ students, 270 guardians, 39 teachers); infrastructure as code with encrypted, restore-tested backups; ~2,260 automated test cases.</li>
+    </ul>
+    <div class="stack">Next.js · Expo / React Native · PostgreSQL · Prisma · Zod · Railway · Cloudflare R2 · Playwright</div>
+  </div>
+
+  <div class="item">
+    <div class="item-head">
+      <h3>WhatsApp Campaign &amp; CRM Platform <span class="org">· credit-origination fintech</span></h3>
+      <span class="when">Oct 2025 – Present</span>
+    </div>
+    <ul>
+      <li>Multi-step WhatsApp and SMS campaigns that stop the moment a prospect replies, a shared inbox and a sales CRM; 19,627 contacts across 150+ campaigns.</li>
+      <li>PostgreSQL claim-lock dispatcher with lease-based crash recovery instead of a message broker; idempotent admin API; ~800 automated tests.</li>
+    </ul>
+    <div class="stack">TypeScript · Next.js · Node / Express · PostgreSQL · Prisma · WhatsApp Cloud API · Railway</div>
+  </div>
+
+  <div class="item">
+    <div class="item-head">
+      <h3>Field-Sales System <span class="org">· Dal Santo, bicycle manufacturer (Fire Bird, Raleigh, KTM)</span></h3>
+      <span class="when">Dec 2024 – Present</span>
+    </div>
+    <ul>
+      <li>Replaced the reps' Windows desktop app with a mobile web app that requires verified GPS on every order (visits are paid as travel expenses), syncing through a durable outbox into the factory's legacy SQL Server without changing its schema.</li>
+      <li>Also built the three brand sites, a Tienda Nube store and their VPS hosting.</li>
+    </ul>
+  </div>
+
+  <div class="item">
+    <div class="item-head">
+      <h3>Vayra <span class="org">· own product · native iPhone app · getvayra.com</span></h3>
+      <span class="when">Sep 2026 – Present</span>
+    </div>
+    <ul>
+      <li>Turns saved TikTok and Instagram travel videos into a shared trip plan: AI place extraction from captions, on-screen text and audio (97.6% accuracy on real links), offline-first sync, group voting and shared expenses.</li>
+    </ul>
+    <div class="stack">Swift 6 · SwiftUI · SwiftData · MapKit · Vision · Foundation Models · Supabase · Claude</div>
+  </div>
+
+  <div class="item">
+    <div class="item-head">
+      <h3>De Brasi Real Estate <span class="org">· property catalog and admin CMS · debrasi.com.ar</span></h3>
+      <span class="when">Nov 2025 – 2026</span>
+    </div>
+    <ul>
+      <li>Self-managed catalog with an 8-state property workflow, USD/ARS pricing and a media pipeline with direct-to-storage uploads and orphan-file reconciliation.</li>
+    </ul>
+  </div>
+</section>
+
+<section>
+  <h2>Skills</h2>
+  <dl class="skills">
+    <dt>Backend &amp; data</dt><dd>TypeScript, Node.js, Express, NestJS, REST APIs, background jobs, PostgreSQL, Supabase (RLS), Prisma, SQL Server, MySQL</dd>
+    <dt>Web &amp; mobile</dt><dd>Next.js, React, Tailwind CSS, Swift / SwiftUI, React Native / Expo, Capacitor, App Store and Google Play</dd>
+    <dt>AI</dt><dd>Claude API, Vercel AI SDK, embeddings / pgvector, LLM evals, Claude Code</dd>
+    <dt>Integrations</dt><dd>WhatsApp Cloud API, SMS, Google Sheets, Google Places, legacy databases</dd>
+    <dt>Infra &amp; quality</dt><dd>Vercel, Railway, Docker, Coolify / VPS, Cloudflare R2, GitHub Actions, Sentry, Vitest, Playwright</dd>
+  </dl>
+</section>
+
+<div class="two-col">
+  <section class="edu">
+    <h2>Education</h2>
+    <p><strong>Digital House</strong> · Certified Tech Developer <span class="when">2023 – 2025</span></p>
+    <p><strong>UAI</strong> · BSc in IT Management (in progress) <span class="when">2025 – 2028</span></p>
+    <p><strong>Mindhub</strong> · Full-Stack Developer Bootcamp <span class="when">2021</span></p>
+  </section>
+  <section class="edu">
+    <h2>Languages</h2>
+    <p><strong>Spanish</strong> · native</p>
+    <p><strong>English</strong> · C1, Cambridge CAE</p>
+  </section>
+</div>
+
+</body>
+</html>
