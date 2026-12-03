@@ -1,38 +1,52 @@
 @import "tailwindcss";
 
 /*
- * Design tokens. The whole palette lives here — change --accent
- * (light and dark) to re-theme the site.
+ * "Ficha técnica" design: each project is a numbered sheet with a title
+ * block, like a drawing set. Paper, ink and one safety-orange accent.
+ * The whole palette lives here.
  */
 :root {
-  --bg: #ffffff;
-  --surface: #f7f7f6;
-  --fg: #18181b;
-  --muted: #51525c;
-  --edge: #e4e4e7;
-  --accent: #2563eb;
+  --paper: #f1f2ee;
+  --sheet: #fafaf7;
+  --ink: #17202a;
+  --muted: #56616b;
+  --rule: #d3d7d2;
+  --chip: #e6e8e3;
+  --accent: #d9531e; /* marks, big numbers */
+  --accent-ink: #a93f12; /* orange text on paper (AA contrast) */
+  --live: #2f8f55;
+  --beta: #b8860b;
 }
 
 [data-theme="dark"] {
-  --bg: #0b0b0d;
-  --surface: #141417;
-  --fg: #f4f4f5;
-  --muted: #a1a1aa;
-  --edge: #26262b;
-  --accent: #7aaaff;
+  --paper: #111619;
+  --sheet: #171d21;
+  --ink: #e7ebe8;
+  --muted: #9ba6ad;
+  --rule: #2c353b;
+  --chip: #222a30;
+  --accent: #ff7a3d;
+  --accent-ink: #ff9a66;
+  --live: #4cc27f;
+  --beta: #e0b23a;
   color-scheme: dark;
 }
 
-/* Expose tokens as Tailwind utilities: bg-bg, text-fg, border-edge, text-accent… */
+/* Tokens as Tailwind utilities: bg-paper, text-ink, border-rule, text-accent… */
 @theme inline {
-  --color-bg: var(--bg);
-  --color-surface: var(--surface);
-  --color-fg: var(--fg);
+  --color-paper: var(--paper);
+  --color-sheet: var(--sheet);
+  --color-ink: var(--ink);
   --color-muted: var(--muted);
-  --color-edge: var(--edge);
+  --color-rule: var(--rule);
+  --color-chip: var(--chip);
   --color-accent: var(--accent);
-  --font-sans: var(--font-inter), ui-sans-serif, system-ui, sans-serif;
-  --font-mono: var(--font-jetbrains-mono), ui-monospace, monospace;
+  --color-accent-ink: var(--accent-ink);
+  --color-live: var(--live);
+  --color-beta: var(--beta);
+  --font-sans: var(--font-plex-sans), ui-sans-serif, system-ui, sans-serif;
+  --font-mono: var(--font-plex-mono), ui-monospace, "SF Mono", Menlo, monospace;
+  --font-display: var(--font-archivo), "Arial Narrow", ui-sans-serif, sans-serif;
 }
 
 html {
@@ -41,14 +55,14 @@ html {
 }
 
 body {
-  background-color: var(--bg);
-  color: var(--fg);
+  background-color: var(--paper);
+  color: var(--ink);
   text-rendering: optimizeLegibility;
 }
 
 ::selection {
   background-color: var(--accent);
-  color: var(--bg);
+  color: var(--sheet);
 }
 
 :focus-visible {
@@ -56,32 +70,32 @@ body {
   outline-offset: 2px;
 }
 
-/*
- * Fade-in on scroll. The hidden state only applies under html.js
- * (set by the inline script in layout.tsx), so content stays visible
- * without JavaScript. IntersectionObserver adds .is-visible.
- */
-html.js .reveal {
-  opacity: 0;
-  translate: 0 0.75rem;
-  transition:
-    opacity 0.5s ease-out,
-    translate 0.5s ease-out;
+h1,
+h2,
+h3 {
+  text-wrap: balance;
 }
 
-html.js .reveal.is-visible {
-  opacity: 1;
-  translate: 0 0;
+/* Condensed display face: Archivo at a narrower width axis. */
+.font-display {
+  font-stretch: 82%;
+}
+
+/* Small uppercase mono label used across title blocks and section heads. */
+.label {
+  font-family: var(--font-mono);
+  font-size: 0.72rem;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--muted);
+}
+
+.tabular {
+  font-variant-numeric: tabular-nums;
 }
 
 @media (prefers-reduced-motion: reduce) {
   html {
     scroll-behavior: auto;
-  }
-
-  html.js .reveal {
-    opacity: 1;
-    translate: none;
-    transition: none;
   }
 }

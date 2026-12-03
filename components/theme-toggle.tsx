@@ -5,9 +5,9 @@ import { MoonIcon, SunIcon } from "@/components/icons";
 
 /**
  * Light/dark toggle. The initial theme is applied before hydration by the
- * inline script in layout.tsx; this component only reads and switches it.
+ * inline script in the layout; this component only reads and switches it.
  */
-export function ThemeToggle() {
+export function ThemeToggle({ toLight, toDark }: { toLight: string; toDark: string }) {
   // null until mounted — the server doesn't know the active theme.
   const [theme, setTheme] = useState<"light" | "dark" | null>(null);
 
@@ -30,8 +30,8 @@ export function ThemeToggle() {
     <button
       type="button"
       onClick={toggle}
-      aria-label={theme === "dark" ? "Switch to light theme" : "Switch to dark theme"}
-      className="rounded-md border border-edge p-2 text-muted transition-colors hover:border-accent hover:text-fg"
+      aria-label={theme === "dark" ? toLight : toDark}
+      className="border border-rule p-2 text-muted transition-colors hover:border-ink hover:text-ink"
     >
       {/* Render both icons and pick via CSS before mount to avoid a flash. */}
       {theme === null ? (
