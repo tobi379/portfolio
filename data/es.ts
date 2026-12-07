@@ -4,9 +4,9 @@ export const es: Content = {
   lang: "es",
   locale: "es_AR",
   meta: {
-    title: "Tobías Pazos · Desarrollador full stack y mobile",
+    title: "Tobías Pazos · Software a medida",
     description:
-      "Desarrollador full stack y mobile freelance en Argentina. Construyo plataformas completas para empresas: SaaS de obras y finanzas, plataformas escolares con apps iOS/Android, apps nativas para iPhone y CRMs con WhatsApp.",
+      "Desarrollo software a medida para negocios que hoy funcionan con Excel, WhatsApp y procesos manuales: paneles de gestión, apps para iPhone y Android, automatizaciones y CRMs. Freelance en Argentina.",
   },
   ui: {
     skip: "Ir al contenido",
@@ -23,6 +23,8 @@ export const es: Content = {
     status: "Estado",
     links: "Enlaces",
     readCase: "Ver el caso completo",
+    solution: "La solución",
+    result: "El resultado",
     backToWork: "Volver a proyectos",
     problem: "El problema",
     myRole: "Mi rol",
@@ -33,53 +35,53 @@ export const es: Content = {
     flow: "Cómo se mueven los datos",
     newTab: "se abre en una pestaña nueva",
     workIntro:
-      "Seis sistemas que usa gente real todos los días. Cada uno es un caso completo: el problema, las decisiones que tomé y lo que costaron.",
+      "Seis casos reales: el problema que tenía cada negocio, la solución que armé y qué cambió. Cada uno tiene su página con el detalle técnico.",
     otherIntro: "Productos y sitios para clientes, construidos y entregados.",
   },
   hero: {
-    role: "Desarrollador full stack & mobile",
-    headline: "Construyo plataformas completas para empresas, desde la base de datos hasta la app en las tiendas.",
+    role: "Software a medida · Full stack & mobile",
+    headline: "Software a medida para negocios que hoy funcionan con Excel, WhatsApp y procesos manuales.",
     lede:
-      "Freelance desde 2024. En el último año lancé un SaaS de gestión de obras y finanzas, una plataforma escolar con apps para iOS y Android, una app nativa para iPhone y un CRM con WhatsApp. Trabajo directo con los dueños de cada negocio y entrego por etapas.",
+      "Escucho cómo trabaja tu equipo, encuentro dónde se pierde tiempo o información, y construyo la solución: un panel de gestión, una app o una automatización. Desde la primera reunión hasta que tu equipo lo usa todos los días.",
     meta: [
       { label: "Base", value: "Argentina (UTC−3)" },
       { label: "Inglés", value: "C1 · Cambridge CAE" },
       { label: "Disponibilidad", value: "Abierto a nuevos proyectos" },
     ],
     stats: [
-      { value: "5", label: "sistemas en producción, más una app en beta" },
-      { value: "3", label: "apps móviles: iOS nativo, Expo y Capacitor" },
-      { value: "4.000+", label: "commits propios en los últimos 13 meses" },
-      { value: "191", label: "tablas con aislamiento por empresa en el SaaS más grande" },
+      { value: "10+", label: "negocios: construcción, educación, fintech, industria e inmobiliarias" },
+      { value: "5", label: "sistemas en producción que se usan todos los días" },
+      { value: "3", label: "apps móviles para iPhone y Android" },
+      { value: "2024", label: "trabajando directo con dueños de negocios" },
     ],
   },
   services: {
-    title: "Servicios",
-    intro: "Lo que podés contratarme. Cada proyecto lo hago yo, de punta a punta, y queda funcionando en producción.",
+    title: "Qué problemas resuelvo",
+    intro: "Contame qué te está costando hoy. Estas son las situaciones que más veo, y lo que armo para cada una.",
     items: [
       {
-        title: "Plataformas y SaaS para empresas",
-        body: "Plataformas multiempresa con roles, cobros y tableros, para manejar tu propia operación o para vender como suscripción mensual.",
+        title: "«Todo está en planillas y nadie sabe cuál es la última»",
+        body: "Un panel de gestión a medida, con roles y permisos, que reemplaza las planillas y deja registro de cada cambio.",
       },
       {
-        title: "Apps para iPhone y Android",
-        body: "Nativas en Swift o multiplataforma con Expo, publicadas en App Store y Google Play con las cuentas de tu empresa.",
+        title: "«Atendemos todo a mano por WhatsApp»",
+        body: "Campañas y respuestas automáticas con la API oficial de WhatsApp, una bandeja compartida para el equipo y un CRM de ventas.",
       },
       {
-        title: "WhatsApp, IA y automatización",
-        body: "Campañas y bots con la API oficial de WhatsApp, copilotos y extracción de datos con IA, e integraciones que eliminan trabajo manual.",
+        title: "«Nuestro sistema es viejo y nadie se anima a tocarlo»",
+        body: "Lo llevo a la web sin frenar el negocio, conectándome con las bases de datos que ya existen aunque no se puedan modificar.",
       },
       {
-        title: "Modernizar sistemas viejos",
-        body: "Llevar apps de escritorio y planillas a la web sin frenar el negocio, conectando con bases de datos que no se pueden tocar.",
+        title: "«El equipo trabaja en la calle o en obra»",
+        body: "Apps para iPhone y Android (nativas o con Expo), publicadas en las tiendas con las cuentas de tu empresa.",
       },
       {
-        title: "Sitios web y catálogos",
-        body: "Sitios y catálogos de productos rápidos y autogestionables para marcas y empresas, con un panel que tu equipo puede usar.",
+        title: "«Queremos vender nuestro software a otras empresas»",
+        body: "Plataformas multiempresa con suscripciones, pagos recurrentes y un panel para administrar clientes.",
       },
       {
-        title: "Mantenimiento y hosting",
-        body: "Monitoreo, backups, actualizaciones y hosting en Vercel, Railway o tu propio servidor, con un plan mensual de horas.",
+        title: "«Necesitamos presencia online que podamos actualizar»",
+        body: "Sitios y catálogos rápidos y autogestionables, más mantenimiento y hosting con un plan mensual de horas.",
       },
     ],
   },
@@ -88,8 +90,8 @@ export const es: Content = {
     intro: "Etapas claras, precios fijos y nada que te ate a mí.",
     steps: [
       {
-        title: "Llamada y definición",
-        body: "Acordamos qué construir primero, un precio fijo por etapa y criterios de aceptación por escrito.",
+        title: "Entiendo el problema",
+        body: "Hablo con quienes hacen el trabajo, veo dónde se pierde tiempo o información y acordamos qué resolver primero, con un precio fijo por etapa.",
       },
       {
         title: "Entregas por etapas",
@@ -112,8 +114,12 @@ export const es: Content = {
       kind: "SaaS de gestión de obras y finanzas para estudios de arquitectura",
       context: "Sheltr · construction-tech · Buenos Aires",
       oneLiner:
-        "Una plataforma multiempresa que maneja las obras de punta a punta: presupuestos, compras, contratistas, facturación al cliente y finanzas del estudio, con la cotización del dólar guardada en cada movimiento.",
-      role: "Desarrollador full stack principal. Autor del 82 % de los commits del proyecto, en un equipo de cinco.",
+        "Me sumé a la plataforma ya en marcha. Detectaba los problemas del día a día de obra (presupuestos, compras, contratistas, caja) y los resolvía de punta a punta, del modelo de datos a la pantalla.",
+      brief: {
+        problem: "Un estudio de arquitectura manejaba sus obras con planillas y grupos de WhatsApp. La obra y la plata estaban en lugares distintos, y los números se distorsionaban al mezclar pesos y dólares.",
+        result: "Presupuesto contra costo real por obra, compras y finanzas del estudio en un solo lugar, con los contratistas cargando gastos desde WhatsApp.",
+      },
+      role: "Desarrollador full stack en un producto en marcha. Autor del 82 % de los commits del proyecto, en un equipo de cinco.",
       period: "Abr 2026 – Dic 2026",
       status: { label: "En producción", live: true },
       metrics: [
@@ -121,11 +127,6 @@ export const es: Content = {
         { value: "273", label: "endpoints de API" },
         { value: "191", label: "tablas con seguridad por fila" },
         { value: "47", label: "procesos programados" },
-      ],
-      cardBullets: [
-        "Presupuesto, compras, caja chica, flujo de caja proyectado y seguimiento de presupuesto contra costo real por obra. El precio real de compra alimenta la próxima cotización.",
-        "Contratistas y proveedores cargan gastos, aprobaciones y documentos por WhatsApp, con deshacer, protecciones de escritura y evaluaciones de IA semanales en CI.",
-        "Capa de IA: copiloto que elige entre modelos de Claude, inteligencia de precios de proveedores, riesgo de contratistas y predicción de atrasos.",
       ],
       stack: [
         "Next.js 16",
@@ -181,7 +182,7 @@ export const es: Content = {
         problem:
           "Un estudio de arquitectura y dirección de obra manejaba sus proyectos con decenas de planillas y grupos de WhatsApp. La obra y la plata vivían en lugares distintos, y cada número financiero se distorsionaba al mezclar pesos y dólares en una economía con inflación alta. Tres usuarios muy distintos necesitaban una sola fuente de verdad: directores de obra y arquitectos en la computadora, contratistas por WhatsApp desde la obra y clientes mirando un resumen financiero claro.",
         role:
-          "Desarrollador full stack principal entre abril y diciembre de 2026, autor del 82 % de los commits en un equipo de cinco. Me ocupé de funcionalidades completas, desde el modelo de datos hasta lo que ve el usuario, participé en las decisiones de arquitectura y programé con herramientas de IA como forma principal de trabajo.",
+          "Me sumé entre abril y diciembre de 2026 a una plataforma que ya estaba en producción. Mi trabajo era encontrar los problemas del día a día de obra que el producto todavía no resolvía y resolverlos de punta a punta: del modelo de datos a lo que ve el usuario. Fui autor del 82 % de los commits del proyecto, en un equipo de cinco, y participé en las decisiones de arquitectura.",
         workOn: [
           {
             title: "Presupuestos, compras y costos reales.",
@@ -216,7 +217,11 @@ export const es: Content = {
       kind: "Panel web de administración y app para iOS y Android para un instituto de inglés",
       context: "Instituto privado de inglés con clases online · Argentina",
       oneLiner:
-        "Reemplazó las planillas con las que un instituto manejaba inscripciones, asistencia, notas, cuotas y sueldos docentes, con una sola app para familias, alumnos, docentes y administración.",
+        "Un panel web para la administración y una app para familias, alumnos y docentes, con un motor de cuotas que reproduce las reglas del instituto.",
+      brief: {
+        problem: "Inscripciones, asistencia, notas, cuotas y sueldos se manejaban con planillas, WhatsApp y mails. Se perdía registro y las familias no sabían cuánto debían ni por qué.",
+        result: "Cada familia ve su cuota y por qué tiene ese importe, los docentes toman asistencia desde el celular y los sueldos se calculan solos.",
+      },
       role: "Desarrollador único: producto, backend, web, app móvil e infraestructura.",
       period: "Jul 2026 – Nov 2026",
       status: { label: "Web en producción · apps en revisión de tiendas", live: true },
@@ -225,11 +230,6 @@ export const es: Content = {
         { value: "156", label: "endpoints de API" },
         { value: "~46", label: "pantallas móviles" },
         { value: "49", label: "modelos de datos" },
-      ],
-      cardBullets: [
-        "Motor de cuotas con descuento por hermanos, prorrateo y crédito por inasistencias avisadas, verificado con un test automático contra la planilla original del instituto.",
-        "Una app en Expo para cuatro roles: las familias pagan y suben comprobantes, los docentes toman asistencia desde el celular, la administración aprueba y todos reciben notificaciones.",
-        "Infraestructura como código, con backups diarios cifrados y una restauración ensayada.",
       ],
       stack: [
         "Next.js 16",
@@ -309,7 +309,11 @@ export const es: Content = {
       kind: "App nativa para iPhone que convierte videos de viajes guardados en un plan compartido",
       context: "Producto propio · iOS",
       oneLiner:
-        "Compartís un video de viajes de TikTok, Instagram o YouTube y Vayra encuentra cada lugar mencionado, lo pone en el mapa y lo convierte en un plan día por día, con reservas, gastos compartidos y votación en grupo.",
+        "Una app para iPhone: compartís un video y encuentra cada lugar mencionado, lo pone en el mapa y arma el itinerario con reservas y gastos compartidos.",
+      brief: {
+        problem: "La gente guarda cientos de videos de viajes y nunca los vuelve a mirar. El plan termina repartido entre notas y grupos de WhatsApp.",
+        result: "97,6 % de precisión detectando lugares en links reales. Hoy está en beta en TestFlight.",
+      },
       role: "Producto propio: diseño, app iOS, backend y pipeline de IA.",
       period: "Sep 2026 – hoy",
       status: { label: "Beta en TestFlight", live: false },
@@ -318,11 +322,6 @@ export const es: Content = {
         { value: "~46 mil", label: "líneas de Swift" },
         { value: "11", label: "edge functions" },
         { value: "~2.250", label: "textos traducidos, ES/EN" },
-      ],
-      cardBullets: [
-        "Extracción a partir del texto del post, el texto que aparece en pantalla y el audio de cada video, y después geolocalización con una segunda pasada que busca en la web.",
-        "Sincronización offline-first compartida por la app, la extensión para compartir y el widget.",
-        "Viajes en grupo: votación decidida en el servidor, gastos compartidos con saldos y requisitos de entrada según el pasaporte de cada viajero.",
       ],
       stack: [
         "Swift 6",
@@ -408,7 +407,11 @@ export const es: Content = {
       kind: "Campañas por WhatsApp y SMS, bandeja compartida y CRM de ventas para una financiera",
       context: "Fintech de créditos personales · 19.627 contactos en más de 150 campañas",
       oneLiner:
-        "Una plataforma de dos servicios que corre campañas salientes de varios pasos por WhatsApp (Meta Cloud API): seguimientos en secuencia que se frenan apenas la persona responde y pasan la conversación a un asesor.",
+        "Campañas automáticas de varios pasos que se frenan apenas la persona responde, una bandeja compartida para el equipo y un CRM de ventas.",
+      brief: {
+        problem: "Una financiera necesitaba contactar a miles de prospectos por WhatsApp sin hacerlo a mano, sin mandar mensajes duplicados y sin seguir escribiéndole a quien ya respondió.",
+        result: "19.627 contactos en más de 150 campañas, con el equipo comercial atendiendo solo a quienes responden.",
+      },
       role: "Desarrollador único, trabajando directo con el dueño.",
       period: "Oct 2025 – hoy",
       status: { label: "En producción", live: true },
@@ -417,11 +420,6 @@ export const es: Content = {
         { value: "150+", label: "campañas" },
         { value: "~800", label: "casos de test automáticos" },
         { value: "134", label: "endpoints de API" },
-      ],
-      cardBullets: [
-        "Elegí un despachador con bloqueo en PostgreSQL en lugar de una cola Redis/BullMQ: la misma garantía de envío único con mucha menos infraestructura que operar.",
-        "Cada paso automático se vuelve a verificar justo antes de enviarse, así un seguimiento nunca le llega a alguien que ya respondió.",
-        "Recuperación ante caídas incorporada al modelo de datos (lease más heartbeat), así dos réplicas nunca procesan el mismo trabajo.",
       ],
       stack: [
         "TypeScript",
@@ -516,7 +514,11 @@ export const es: Content = {
       kind: "App web de pedidos para vendedores, con GPS en cada pedido, que escribe en la base heredada de la fábrica",
       context: "Dal Santo · fábrica de bicicletas (Fire Bird, Raleigh, KTM) · cliente desde dic 2024",
       oneLiner:
-        "Modernicé la aplicación de escritorio para Windows que usaban los vendedores y la convertí en una app web para el celular. Cada pedido queda con su ubicación GPS, así la administración ve desde dónde se generó, y los pedidos llegan a la base heredada de la fábrica sin modificarla, aunque esa base esté caída.",
+        "Una app web para el celular que exige ubicación GPS en cada pedido y lo envía al sistema de la fábrica sin modificarlo.",
+      brief: {
+        problem: "Los vendedores cargaban pedidos en una app de escritorio vieja y cobraban viáticos, pero la administración sospechaba que algunos los cargaban desde su casa.",
+        result: "Cada pedido queda con su ubicación verificada, y las ventas siguen aunque el sistema de la fábrica se caiga.",
+      },
       role: "Desarrollador único, cliente continuo. También hice los tres sitios de marca y la tienda online.",
       period: "Dic 2024 – hoy",
       status: { label: "En producción", live: true },
@@ -524,11 +526,6 @@ export const es: Content = {
         { value: "100 %", label: "de los pedidos con ubicación GPS verificada" },
         { value: "0", label: "cambios al esquema de la base heredada" },
         { value: "Windows → web", label: "app de escritorio reemplazada por una app para el celular" },
-      ],
-      cardBullets: [
-        "Los vendedores cobran viáticos y la administración sospechaba que algunos cargaban pedidos desde su casa. Ahora ningún pedido se guarda sin una ubicación GPS válida, verificada en el servidor.",
-        "Una bandeja de salida persistente en lugar de escribir directo en la base de la fábrica: los pedidos se guardan primero en Postgres, así los vendedores siguen vendiendo aunque la fábrica se caiga.",
-        "Integrado a un sistema heredado que no podía modificar, respetando su formato histórico exacto sin cortar una operación en marcha.",
       ],
       stack: ["TypeScript", "Next.js", "React", "PostgreSQL", "SQL Server", "Zod", "Tailwind", "Coolify", "Docker"],
       flow: ["Celular + GPS", "Bandeja en Postgres", "Worker de sincronización", "SQL Server heredado"],
@@ -581,7 +578,11 @@ export const es: Content = {
       kind: "Catálogo de propiedades y panel de carga para una inmobiliaria",
       context: "Inmobiliaria · zona norte de Buenos Aires",
       oneLiner:
-        "Un catálogo de propiedades autogestionado que reemplazó un sitio lento y viejo y la dependencia de los portales inmobiliarios: un sitio público para los compradores y un panel donde el equipo, sin conocimientos técnicos, carga las propiedades.",
+        "Un catálogo propio, rápido y autogestionable, con un panel donde el equipo carga propiedades y lee consultas sin depender de nadie.",
+      brief: {
+        problem: "La inmobiliaria tenía un sitio lento y viejo, y dependía de los portales para mostrar sus propiedades.",
+        result: "En producción en debrasi.com.ar: el equipo publica y actualiza sus propiedades por su cuenta.",
+      },
       role: "Desarrollador único, unos dos meses hasta producción.",
       period: "Nov 2025 – 2026",
       status: { label: "En producción", live: true },
@@ -589,11 +590,6 @@ export const es: Content = {
         { value: "8", label: "estados de propiedad en el flujo" },
         { value: "USD/ARS", label: "doble moneda" },
         { value: "~2", label: "meses hasta producción" },
-      ],
-      cardBullets: [
-        "Resolví los archivos huérfanos desde tres lados (limpieza por vencimiento, borrado en dos pasos y un script de conciliación), así el almacenamiento nunca acumula basura.",
-        "Los archivos son una entidad propia con máquina de estados, y se suben directo al almacenamiento con una confirmación diferida e idempotente.",
-        "Modelo de datos pensado para el negocio: flujo de 8 estados por propiedad, dos monedas y galerías ordenables arrastrando.",
       ],
       stack: ["Next.js", "React", "TypeScript", "PostgreSQL", "Prisma", "Cloudflare R2", "sharp", "Google Places", "Tailwind"],
       shots: [
@@ -713,7 +709,7 @@ export const es: Content = {
   ],
   about: {
     body: [
-      "Soy desarrollador y vivo en Argentina. Construyo y opero productos completos para pymes y empresas medianas: el modelo de datos, el backend, las apps web y móviles, y la infraestructura donde corren.",
+      "Soy desarrollador y vivo en Argentina. Me especializo en negocios que crecieron con planillas, WhatsApp y procesos manuales, y necesitan un sistema que los ordene. Me ocupo de todo: entender el problema, diseñar la solución, programarla y mantenerla funcionando.",
       "Trabajo directo con los dueños, entrego por etapas con criterios de aceptación acordados y dejo cada sistema con tests automáticos, backups y las cuentas a nombre del cliente. Programo con herramientas de IA, con tests y chequeos automáticos que validan cada cambio, lo que permite que un desarrollador entregue lo que antes requería un equipo.",
     ],
     educationTitle: "Formación",

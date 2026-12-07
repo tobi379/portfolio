@@ -200,3 +200,22 @@ export function TitleBlock({
     </aside>
   );
 }
+
+/** Problem → solution → result, the way each case is pitched. */
+export function Brief({ project, ui }: { project: Project; ui: Content["ui"] }) {
+  const rows = [
+    { label: ui.problem, text: project.brief.problem },
+    { label: ui.solution, text: project.oneLiner },
+    { label: ui.result, text: project.brief.result },
+  ];
+  return (
+    <dl className="grid max-w-[74ch] gap-4">
+      {rows.map((row) => (
+        <div key={row.label} className="grid gap-1 sm:grid-cols-[8.5rem_minmax(0,1fr)] sm:gap-5">
+          <dt className="label pt-[0.2rem]">{row.label}</dt>
+          <dd className="leading-relaxed">{row.text}</dd>
+        </div>
+      ))}
+    </dl>
+  );
+}

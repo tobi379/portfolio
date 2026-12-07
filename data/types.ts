@@ -31,8 +31,8 @@ export type Project = {
   period: string;
   status: { label: string; live: boolean };
   metrics: { value: string; label: string }[];
-  /** The 2-3 strongest points, shown on the home page. */
-  cardBullets: string[];
+  /** Problem and result for the home card; the solution is `oneLiner`. */
+  brief: { problem: string; result: string };
   stack: string[];
   shots?: Shot[];
   /** Data-flow chips for systems with no public screenshots. */
@@ -77,6 +77,8 @@ export type Content = {
     status: string;
     links: string;
     readCase: string;
+    solution: string;
+    result: string;
     backToWork: string;
     problem: string;
     myRole: string;

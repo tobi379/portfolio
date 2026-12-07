@@ -4,7 +4,7 @@ import { notFound } from "next/navigation";
 import { getContent, isLang, langs, otherLang } from "@/data";
 import type { DetailPoint } from "@/data/types";
 import { Header } from "@/components/header";
-import { Flow, Metrics, Shots, StackList, TitleBlock } from "@/components/parts";
+import { Brief, Flow, Metrics, Shots, StackList, TitleBlock } from "@/components/parts";
 
 type Params = Promise<{ lang: string; slug: string }>;
 
@@ -77,7 +77,7 @@ export default async function WorkPage({ params }: { params: Params }) {
                 {project.title}
               </h1>
               <p className="text-[1.1rem] text-muted">{project.kind}</p>
-              <p className="max-w-[68ch] text-[1.05rem] leading-relaxed">{project.oneLiner}</p>
+              <Brief project={project} ui={c.ui} />
               <Metrics metrics={project.metrics} />
             </div>
             <TitleBlock project={project} index={index} total={c.projects.length} ui={c.ui} />

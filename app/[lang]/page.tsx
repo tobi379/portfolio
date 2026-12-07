@@ -4,7 +4,7 @@ import { site } from "@/data/site";
 import type { Content, Project } from "@/data/types";
 import { Header } from "@/components/header";
 import { ArrowUpRightIcon, DownloadIcon, GitHubIcon, LinkedInIcon, MailIcon } from "@/components/icons";
-import { Flow, Metrics, Shots, StackList, TitleBlock } from "@/components/parts";
+import { Brief, Flow, Metrics, Shots, StackList, TitleBlock } from "@/components/parts";
 import { notFound } from "next/navigation";
 
 type Params = Promise<{ lang: string }>;
@@ -133,14 +133,7 @@ function ProjectSheet({ project, index, c }: { project: Project; index: number; 
           </h3>
           <p className="text-[1.05rem] text-muted">{project.kind}</p>
         </header>
-        <p className="max-w-[68ch] leading-relaxed">{project.oneLiner}</p>
-        <ul className="grid max-w-[70ch] gap-2">
-          {project.cardBullets.map((b) => (
-            <li key={b} className="relative pl-5 leading-relaxed before:absolute before:left-0 before:top-[0.72em] before:h-[2px] before:w-[9px] before:bg-accent">
-              {b}
-            </li>
-          ))}
-        </ul>
+        <Brief project={project} ui={c.ui} />
         {project.shots && <Shots shots={project.shots} />}
         {project.flow && !project.shots && <Flow steps={project.flow} label={c.ui.flow} />}
         <Metrics metrics={project.metrics} />

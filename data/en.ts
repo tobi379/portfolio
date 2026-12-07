@@ -4,9 +4,9 @@ export const en: Content = {
   lang: "en",
   locale: "en_US",
   meta: {
-    title: "Tobías Pazos · Full-stack & mobile developer",
+    title: "Tobías Pazos · Custom software",
     description:
-      "Freelance full-stack and mobile developer in Argentina. I build complete business platforms: construction and finance SaaS, school platforms with iOS/Android apps, native iPhone apps and WhatsApp CRMs.",
+      "Custom software for businesses that still run on spreadsheets, WhatsApp and manual work: management panels, iPhone and Android apps, automations and CRMs. Freelance developer based in Argentina.",
   },
   ui: {
     skip: "Skip to content",
@@ -23,6 +23,8 @@ export const en: Content = {
     status: "Status",
     links: "Links",
     readCase: "Read the full case",
+    solution: "The solution",
+    result: "The result",
     backToWork: "Back to work",
     problem: "Problem",
     myRole: "My role",
@@ -33,53 +35,53 @@ export const en: Content = {
     flow: "How data moves",
     newTab: "opens in a new tab",
     workIntro:
-      "Six systems used by real people every day. Each one is a full case: the problem, the decisions I made and what they cost.",
+      "Six real cases: the problem each business had, the solution I built and what changed. Each one has its own page with the technical detail.",
     otherIntro: "Products and client sites, built and delivered.",
   },
   hero: {
-    role: "Full-stack & mobile developer",
-    headline: "I build complete business platforms, from the data model to the app in the store.",
+    role: "Custom software · Full-stack & mobile",
+    headline: "Custom software for businesses that still run on spreadsheets, WhatsApp and manual work.",
     lede:
-      "Freelance since 2024. In the last year I shipped a construction and finance SaaS, a school platform with iOS and Android apps, a native iPhone app and a WhatsApp CRM. I work directly with business owners and deliver in stages.",
+      "I listen to how your team works, find where time or information gets lost, and build the fix: a management panel, an app or an automation. From the first call until your team uses it every day.",
     meta: [
       { label: "Based in", value: "Argentina (UTC−3)" },
       { label: "English", value: "C1 · Cambridge CAE" },
       { label: "Availability", value: "Open to new projects" },
     ],
     stats: [
-      { value: "5", label: "systems in production, plus one app in beta" },
-      { value: "3", label: "mobile apps: native iOS, Expo and Capacitor" },
-      { value: "4,000+", label: "commits of my own in the last 13 months" },
-      { value: "191", label: "tables with per-company isolation in the largest SaaS" },
+      { value: "10+", label: "businesses: construction, education, fintech, manufacturing, real estate" },
+      { value: "5", label: "systems in production, used every day" },
+      { value: "3", label: "mobile apps for iPhone and Android" },
+      { value: "2024", label: "working directly with business owners" },
     ],
   },
   services: {
-    title: "Services",
-    intro: "What you can hire me for. Every project is built by me, end to end, and runs in production.",
+    title: "Problems I solve",
+    intro: "Tell me what's slowing you down. These are the situations I see most, and what I build for each one.",
     items: [
       {
-        title: "Business platforms and SaaS",
-        body: "Multi-company platforms with roles, billing and dashboards, to run your own operation or to sell as a monthly subscription.",
+        title: "“Everything lives in spreadsheets and nobody knows which one is current”",
+        body: "A custom management panel with roles and permissions that replaces the spreadsheets and keeps a record of every change.",
       },
       {
-        title: "iPhone and Android apps",
-        body: "Native Swift or cross-platform with Expo, published in the App Store and Google Play under your company's accounts.",
+        title: "“We handle everything by hand on WhatsApp”",
+        body: "Automated campaigns and replies on the official WhatsApp API, a shared inbox for the team and a sales CRM.",
       },
       {
-        title: "WhatsApp, AI and automation",
-        body: "Campaigns and bots on the official WhatsApp API, AI copilots and data extraction, and integrations that remove manual work.",
+        title: "“Our system is old and nobody dares to touch it”",
+        body: "I move it to the web without stopping the business, connecting to the databases you already have, even ones that can't be changed.",
       },
       {
-        title: "Modernizing legacy systems",
-        body: "Move desktop apps and spreadsheets to the web without stopping the business, connecting to databases that can't be changed.",
+        title: "“Our team works in the field”",
+        body: "iPhone and Android apps (native or Expo), published in the stores under your company's accounts.",
       },
       {
-        title: "Websites and catalogs",
-        body: "Fast, self-managed sites and product catalogs for brands and companies, with an admin panel your team can use.",
+        title: "“We want to sell our software to other companies”",
+        body: "Multi-company platforms with subscriptions, recurring payments and a panel to manage customers.",
       },
       {
-        title: "Maintenance and hosting",
-        body: "Monitoring, backups, updates and hosting on Vercel, Railway or your own server, with a monthly plan of hours.",
+        title: "“We need an online presence we can update ourselves”",
+        body: "Fast, self-managed sites and catalogs, plus maintenance and hosting with a monthly plan of hours.",
       },
     ],
   },
@@ -88,8 +90,8 @@ export const en: Content = {
     intro: "Clear stages, fixed prices and nothing locked in on my side.",
     steps: [
       {
-        title: "Call and definition",
-        body: "We agree on what to build first, a fixed price for each stage and written acceptance criteria.",
+        title: "Understand the problem",
+        body: "I talk to the people doing the work, see where time or information gets lost, and we agree on what to solve first, with a fixed price per stage.",
       },
       {
         title: "Delivery in stages",
@@ -112,8 +114,12 @@ export const en: Content = {
       kind: "Construction and finance SaaS for architecture studios",
       context: "Sheltr · construction-tech · Buenos Aires",
       oneLiner:
-        "A multi-company platform that runs construction projects end to end: budgets, purchasing, contractors, client billing and studio finances, with an exchange rate stored on every transaction.",
-      role: "Lead full-stack developer. Author of 82% of the project's commits in a team of five.",
+        "I joined the platform while it was already running. I found the day-to-day problems of the job site (budgets, purchasing, contractors, cash) and solved them end to end, from the data model to the screen.",
+      brief: {
+        problem: "An architecture studio ran its construction projects on spreadsheets and WhatsApp groups. The job site and the money lived in different places, and every number got distorted by mixing pesos and dollars.",
+        result: "Budget vs actual per project, purchasing and studio finances in one place, with contractors logging expenses from WhatsApp.",
+      },
+      role: "Full-stack developer on a product already in production. Author of 82% of the project's commits in a team of five.",
       period: "Apr 2026 – Dec 2026",
       status: { label: "In production", live: true },
       metrics: [
@@ -121,11 +127,6 @@ export const en: Content = {
         { value: "273", label: "API endpoints" },
         { value: "191", label: "tables with row-level security" },
         { value: "47", label: "scheduled jobs" },
-      ],
-      cardBullets: [
-        "Budget, purchases, petty cash, cashflow forecast and budget-vs-actual tracking per project, with the real purchase price feeding the next quote.",
-        "Contractors and suppliers log expenses, approvals and documents over WhatsApp, with undo, write guards and weekly AI evals in CI.",
-        "AI layer: a copilot routed across Claude models, supplier price intelligence, contractor risk scoring and delay prediction.",
       ],
       stack: [
         "Next.js 16",
@@ -181,7 +182,7 @@ export const en: Content = {
         problem:
           "An architecture and construction-management studio ran its projects across dozens of spreadsheets and WhatsApp threads, with the job site and the money living in separate places, and every financial number distorted by mixing pesos and dollars in a high-inflation economy. Three very different users needed one shared source of truth: project managers and architects on desktop, contractors over WhatsApp from the field, and clients checking a clean financial summary.",
         role:
-          "Lead full-stack developer from April to December 2026, author of 82% of the commits in a team of five. I owned features end to end, from the data model to what the user sees, took part in the architecture decisions behind them, and built heavily with AI coding tools.",
+          "I joined a platform that was already in production, from April to December 2026. My job was to find the day-to-day problems of the job site that the product didn't solve yet and solve them end to end, from the data model to what the user sees. I wrote 82% of the project's commits in a team of five and took part in the architecture decisions.",
         workOn: [
           {
             title: "Budgets, purchasing and real costs.",
@@ -216,7 +217,11 @@ export const en: Content = {
       kind: "Admin web panel plus an iOS and Android app for an English institute",
       context: "Private English institute with online classes · Argentina",
       oneLiner:
-        "Replaced the spreadsheets an institute used for enrolment, attendance, grades, monthly fees and teacher payroll, with one app for families, students, teachers and staff.",
+        "An admin web panel and one app for families, students and teachers, with a fee engine that follows the institute's own rules.",
+      brief: {
+        problem: "Enrolment, attendance, grades, fees and payroll lived in spreadsheets, WhatsApp and email. Records got lost, and families didn't know what they owed or why.",
+        result: "Every family sees its fee and why it has that amount, teachers take attendance on their phone, and payroll calculates itself.",
+      },
       role: "Sole developer: product, backend, web, mobile app and infrastructure.",
       period: "Jul 2026 – Nov 2026",
       status: { label: "Web in production · apps in store review", live: true },
@@ -225,11 +230,6 @@ export const en: Content = {
         { value: "156", label: "API endpoints" },
         { value: "~46", label: "mobile screens" },
         { value: "49", label: "data models" },
-      ],
-      cardBullets: [
-        "A fee engine with sibling discounts, pro-rating and credit for notified absences, checked by an automated test against the school's own spreadsheet.",
-        "One Expo app for four roles: families pay and upload receipts, teachers take attendance on their phone, staff approve, everyone gets push notifications.",
-        "Infrastructure as code with encrypted daily backups and a restore that has been rehearsed.",
       ],
       stack: [
         "Next.js 16",
@@ -309,7 +309,11 @@ export const en: Content = {
       kind: "Native iPhone app that turns saved travel videos into a shared trip plan",
       context: "Own product · iOS",
       oneLiner:
-        "Share a TikTok, Instagram or YouTube travel video and Vayra finds every place mentioned, puts it on a map and turns it into a day-by-day plan with bookings, shared expenses and group voting.",
+        "An iPhone app: share a video and it finds every place mentioned, puts it on a map and builds the itinerary with bookings and shared expenses.",
+      brief: {
+        problem: "People save hundreds of travel videos and never look at them again. The actual plan ends up scattered across notes and group chats.",
+        result: "97.6% accuracy finding places in real links. Currently in beta on TestFlight.",
+      },
       role: "Own product: design, iOS app, backend and AI pipeline.",
       period: "Sep 2026 – present",
       status: { label: "Beta on TestFlight", live: false },
@@ -318,11 +322,6 @@ export const en: Content = {
         { value: "~46k", label: "lines of Swift" },
         { value: "11", label: "edge functions" },
         { value: "~2,250", label: "localized strings, EN/ES" },
-      ],
-      cardBullets: [
-        "Extraction from the caption, the text on screen and the audio of each video, then geocoding with a second pass using web search.",
-        "Offline-first sync shared by the app, the share extension and the home-screen widget.",
-        "Group trips: voting decided on the server, shared expenses with balances, and entry rules for each traveller's passport.",
       ],
       stack: [
         "Swift 6",
@@ -408,7 +407,11 @@ export const en: Content = {
       kind: "WhatsApp and SMS campaigns, shared inbox and sales CRM for a lender",
       context: "Credit-origination fintech · 19,627 contacts across 150+ campaigns",
       oneLiner:
-        "A two-service platform running multi-step WhatsApp outbound campaigns over the Meta Cloud API: sequenced follow-ups that stop the instant a prospect replies and hand off to a human agent.",
+        "Automated multi-step campaigns that stop the moment a person replies, a shared inbox for the team and a sales CRM.",
+      brief: {
+        problem: "A lender needed to reach thousands of prospects on WhatsApp without doing it by hand, without duplicate messages, and without writing again to people who had already replied.",
+        result: "19,627 contacts across 150+ campaigns, with the sales team only handling people who reply.",
+      },
       role: "Sole developer, working directly with the owner.",
       period: "Oct 2025 – present",
       status: { label: "In production", live: true },
@@ -417,11 +420,6 @@ export const en: Content = {
         { value: "150+", label: "campaigns" },
         { value: "~800", label: "automated test cases" },
         { value: "134", label: "API endpoints" },
-      ],
-      cardBullets: [
-        "Chose a PostgreSQL claim-lock dispatcher over a Redis/BullMQ queue: the same at-most-once guarantee with far less infrastructure to operate.",
-        "Checks every automated step again right before sending, so a follow-up never lands on someone who already replied.",
-        "Crash recovery built into the data model (lease token plus heartbeat), so two replicas never process the same work.",
       ],
       stack: [
         "TypeScript",
@@ -516,7 +514,11 @@ export const en: Content = {
       kind: "Web order app for sales reps, with GPS on every order, writing into the factory's legacy database",
       context: "Dal Santo · bicycle manufacturer (Fire Bird, Raleigh, KTM) · client since Dec 2024",
       oneLiner:
-        "Modernized the sales team's Windows desktop app into a mobile web app. Every order is stamped with GPS so management can see where it was placed, and orders flow into the factory's legacy database without modifying it, even when that database is down.",
+        "A mobile web app that requires a GPS location on every order and sends it to the factory's system without modifying it.",
+      brief: {
+        problem: "Sales reps loaded orders in an old desktop app and were paid travel expenses, but management suspected some were placing orders from home.",
+        result: "Every order carries a verified location, and sales keep going even when the factory's system is down.",
+      },
       role: "Sole developer, ongoing client. Also built the three brand sites and the direct-to-consumer store.",
       period: "Dec 2024 – present",
       status: { label: "In production", live: true },
@@ -524,11 +526,6 @@ export const en: Content = {
         { value: "100%", label: "of orders with a verified GPS location" },
         { value: "0", label: "changes to the legacy database schema" },
         { value: "Windows → web", label: "desktop app replaced by a phone-first app" },
-      ],
-      cardBullets: [
-        "Reps are paid travel expenses, and management suspected some orders were being placed from home. Now no order is saved without a valid GPS location, checked on the server.",
-        "A durable outbox instead of writing straight to the factory database: orders land in Postgres first, so reps keep selling during factory outages.",
-        "Integrated into a legacy system I couldn't modify, matching its exact historical contract without stopping a live operation.",
       ],
       stack: ["TypeScript", "Next.js", "React", "PostgreSQL", "SQL Server", "Zod", "Tailwind", "Coolify", "Docker"],
       flow: ["Rep's phone + GPS", "Postgres outbox", "Sync worker", "Legacy SQL Server"],
@@ -581,7 +578,11 @@ export const en: Content = {
       kind: "Property catalog and admin CMS for a real-estate brokerage",
       context: "Real-estate brokerage · Buenos Aires north zone",
       oneLiner:
-        "A self-managed property catalog that replaced a slow, dated site and the brokerage's reliance on third-party listing portals: a public site buyers browse and an admin panel where non-technical staff load properties themselves.",
+        "Its own fast, self-managed catalog, with an admin panel where the team loads properties and reads inquiries on their own.",
+      brief: {
+        problem: "The brokerage had a slow, dated website and depended on listing portals to show its properties.",
+        result: "Live at debrasi.com.ar: the team publishes and updates its properties by itself.",
+      },
       role: "Sole developer, about two months to production.",
       period: "Nov 2025 – 2026",
       status: { label: "In production", live: true },
@@ -589,11 +590,6 @@ export const en: Content = {
         { value: "8", label: "property states in the workflow" },
         { value: "USD/ARS", label: "dual currency" },
         { value: "~2", label: "months to production" },
-      ],
-      cardBullets: [
-        "Solved orphaned files from three sides (expiry sweep, split delete path, reconciliation script), so storage never leaks.",
-        "Media as its own entity with an explicit state machine, and direct-to-storage uploads with a deferred, idempotent commit.",
-        "Domain modeling for the business: an 8-state property workflow, two currencies and drag-and-drop ordered galleries.",
       ],
       stack: ["Next.js", "React", "TypeScript", "PostgreSQL", "Prisma", "Cloudflare R2", "sharp", "Google Places", "Tailwind"],
       shots: [
@@ -713,7 +709,7 @@ export const en: Content = {
   ],
   about: {
     body: [
-      "I'm a developer based in Argentina. I build and run complete products for small and mid-size businesses: the data model, the backend, the web and mobile apps, and the infrastructure they run on.",
+      "I'm a developer based in Argentina. I specialize in businesses that grew on spreadsheets, WhatsApp and manual processes and now need a system to bring order. I handle all of it: understanding the problem, designing the solution, building it and keeping it running.",
       "I work directly with owners, deliver in stages with agreed acceptance criteria, and leave every system with automated tests, backups and accounts in the client's name. I build heavily with AI coding tools, with tests and automated checks validating every change, which lets one developer deliver what used to take a team.",
     ],
     educationTitle: "Education",
